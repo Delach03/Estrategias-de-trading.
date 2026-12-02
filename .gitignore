@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+estrategias/data/
+estrategias/vivo/*
+!estrategias/vivo/_app/
+!estrategias/vivo/_planta/
+*.csv
+*.csv.gz
+*.jsonl
+*.log
+*token*.txt
+.env
